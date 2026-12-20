@@ -13,8 +13,9 @@ The program focused on hands-on programming and peer learning. This repository d
 | [Module 2](module2/) | Conditions |
 | [Module 3](module3/) | Loops |
 | [Module 4](module4/) | Simple objects |
+| [Module 5](module5/) | Lists |
 
-Modules 5–9 will be added in subsequent batches.
+Modules 6–9 will be added in subsequent batches.
 
 ## Running the exercises
 
