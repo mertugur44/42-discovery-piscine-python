@@ -1,15 +1,15 @@
 
 # 42 Discovery Piscine — Python
 
-A collection of programming exercises, solutions and learning notes from the three-day **42 Türkiye Discovery Piscine Python Bootcamp**, held on 16–18 December 2026 in Istanbul in collaboration with the Ahmet Çalık Foundation.
+A collection of Python exercises, solutions and learning notes from the three-day 42 Türkiye Discovery Piscine Bootcamp, held on 16–18 December 2026 in Istanbul in collaboration with the Ahmet Çalık Foundation.
 
-The program focused on hands-on programming, algorithmic thinking, problem-solving and peer-to-peer learning in a Linux environment.
+The program focused on hands-on programming, problem-solving and peer-to-peer learning in a Linux environment.
 
 ## Achievement
 
 - Ranked **1st within my team**.
 - Achieved the **highest individual score across the bootcamp — 204 points**.
-- Completed programming exercises across 10 modules, from Module 0 to Module 9.
+- Completed programming exercises across 10 modules.
 
 ## Bootcamp Experience
 
@@ -17,18 +17,11 @@ The program focused on hands-on programming, algorithmic thinking, problem-solvi
 | :---: | :---: |
 | <img src="docs/photos/achievement.jpeg" alt="Achievement ceremony at 42 Istanbul" width="350"> | <img src="docs/photos/coding-workspace.jpeg" alt="Python programming in a Linux environment" width="350"> |
 
-## Technologies & Skills
+## Technologies
 
-| Area | Technologies / Skills |
-| --- | --- |
-| Programming | Python 3 |
-| Operating System | Linux |
-| Development Environment | Visual Studio Code |
-| Command Line | Shell, Terminal |
-| Version Control | Git, GitHub |
-| Programming Fundamentals | Variables, conditionals, loops, functions and data structures |
-| Problem-Solving | Algorithmic thinking and debugging |
-| Learning Method | Hands-on exercises and peer-to-peer learning |
+- Python 3
+- Linux & Shell
+- Git & GitHub
 
 ## Modules
 
@@ -49,14 +42,12 @@ The repository contains exercise requirements, example solutions and expected ou
 
 ## Getting Started
 
-### Clone the Repository
+Clone the repository:
 
 ```bash
 git clone https://github.com/mertugur44/42-discovery-piscine-python.git
 cd 42-discovery-piscine-python
 ```
-
-### Run the Exercises
 
 Python 3 and a Linux-compatible shell are recommended.
 
